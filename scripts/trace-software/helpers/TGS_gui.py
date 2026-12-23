@@ -1166,9 +1166,22 @@ class DataCaptureWindow:
         default. Called right before a scan (test or save) is triggered, so
         the row reflects what the user actually typed at scan time.
         """
-        self.parent_window.template_df.at[self.current_row, 'Condition'] = self.condition_entry.get()
-        self.parent_window.template_df.at[self.current_row, 'Concentration'] = self.concentration_entry.get()
-        self.parent_window.template_df.at[self.current_row, 'Rep'] = self.rep_entry.get()
+        df = self.parent_window.template_df
+        entries = {
+            'Condition': self.condition_entry.get(),
+            'Concentration': self.concentration_entry.get(),
+            'Rep': self.rep_entry.get(),
+        }
+
+        for col, raw_val in entries.items():
+            dtype = df[col].dtype
+            if pd.api.types.is_integer_dtype(dtype):
+                val = int(float(raw_val)) if raw_val.strip() else 0
+            elif pd.api.types.is_float_dtype(dtype):
+                val = float(raw_val) if raw_val.strip() else 0.0
+            else:
+                val = raw_val
+            df.at[self.current_row, col] = val
 
     def makeSaveDir(self):
 
