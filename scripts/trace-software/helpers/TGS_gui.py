@@ -17,7 +17,11 @@ from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 import matplotlib.pyplot as plt
 from . import SigProc as sp
 from . import gold_standard_check
+from pathlib import Path
 
+BASE_DIR = Path(__file__).resolve().parent.parent
+CONFIG_PATH = BASE_DIR / "json" / f"0017.json"
+JSON_DIR = BASE_DIR / "json"
 
 log = logging.getLogger(__name__)
 
@@ -48,10 +52,6 @@ def get_app_dir():
     else:
         # Running as a plain .py script
         return os.path.dirname(os.path.abspath(__file__))
-
-
-APP_DIR = get_app_dir()
-CONFIG_PATH = os.path.join(APP_DIR, '0017.json')
 
 
 def fit_geometry(window, desired_w=None, desired_h=None, margin=0.92):
@@ -537,7 +537,7 @@ class CalibrationCheckWindow:
         self.window.attributes('-topmost', True)
         fit_geometry(self.window, 950, 680)
 
-        gold_path = os.path.join(APP_DIR, 'gold_standard.json')
+        gold_path = os.path.join(JSON_DIR, 'gold_standard.json')
         self.gold_standard = None
         if os.path.exists(gold_path):
             with open(gold_path) as f:
