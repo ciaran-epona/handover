@@ -1,0 +1,161 @@
+{
+  "LotInformation": {
+    "LotID": 17,
+    "BarcodeID": 17,
+    "TestDate": 20221108,
+    "NumberOfAssays": 1,
+    "Version": 3
+  },
+  "ControlRoiConfig": {
+    "ScanLocationOffset": 565,
+    "ScanWindowSize": 124,
+    "BaselineROIOffset": 62,
+    "BaselineROIWidth": 13,
+    "PeakROIWidth": 13
+  },
+  "Assays": [
+    {
+      "CurveLookupTable": [
+        {
+          "TableIndex": 0,
+          "Signal": 0.061,
+          "Concentration": 80.0
+        },
+        {
+          "TableIndex": 1,
+          "Signal": 0.155,
+          "Concentration": 200.0
+        },
+        {
+          "TableIndex": 2,
+          "Signal": 0.260,
+          "Concentration": 400.0
+        },
+        {
+          "TableIndex": 3,
+          "Signal": 0.370,
+          "Concentration": 680.0
+        },
+        {
+          "TableIndex": 4,
+          "Signal": 0.404,
+          "Concentration": 800.0
+        },
+        {
+          "TableIndex": 5,
+          "Signal": 0.462,
+          "Concentration": 1000.0
+        },
+        {
+          "TableIndex": 6,
+          "Signal": 0.527,
+          "Concentration": 1360.0
+        },
+        {
+          "TableIndex": 7,
+          "Signal": 0.551,
+          "Concentration": 1750.0
+        },
+        {
+          "TableIndex": 8,
+          "Signal": 0.561,
+          "Concentration": 2000.0
+        },
+        {
+          "TableIndex": 9,
+          "Signal": 0.561,
+          "Concentration": 2000.0
+        },
+        {
+          "TableIndex": 10,
+          "Signal": 0.561,
+          "Concentration": 2000.0
+        },
+        {
+          "TableIndex": 11,
+          "Signal": 0.561,
+          "Concentration": 2000.0
+        },
+        {
+          "TableIndex": 12,
+          "Signal": 0.561,
+          "Concentration": 2000.0
+        },
+        {
+          "TableIndex": 13,
+          "Signal": 0.561,
+          "Concentration": 2000.0
+        },
+        {
+          "TableIndex": 14,
+          "Signal": 0.561,
+          "Concentration": 2000.0
+        },
+        {
+          "TableIndex": 15,
+          "Signal": 0.561,
+          "Concentration": 2000.0
+        },
+        {
+          "TableIndex": 16,
+          "Signal": 0.561,
+          "Concentration": 2000.0
+        },
+        {
+          "TableIndex": 17,
+          "Signal": 0.561,
+          "Concentration": 2000.0
+        },
+        {
+          "TableIndex": 18,
+          "Signal": 0.561,
+          "Concentration": 2000.0
+        },
+        {
+          "TableIndex": 19,
+          "Signal": 0.561,
+          "Concentration": 2000.0
+        }
+      ],
+      "Identifier": {
+        "Number": 1,
+        "Name": "IgG",
+        "Duration": 285000
+      },
+      "UnitsInformation": {
+        "Units": "mg/dL",
+        "ResultsFormatter": "1",
+        "High": 800,
+        "Low": 400,
+        "Colors": "GOR"
+      },
+      "RoiConfig": {
+        "ScanLocationOffset": 162,
+        "ScanWindowSize": 100,
+        "BaselineROIOffset": 62,
+        "BaselineROIWidth": 13,
+        "PeakROIWidth": 13
+      }
+    }
+  ],
+  "LedBrightnessScalar": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+  ],
+  "CorrectionFactorScalar": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+  ]
+}
